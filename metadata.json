@@ -1,0 +1,6 @@
+{
+  "name": "Anonymity Lab",
+  "description": "An educational cryptographic sandbox and security simulator exploring Tor routing, PGP messaging, Monero transaction privacy, and private smart contracts on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
